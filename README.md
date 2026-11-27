@@ -1,16 +1,6 @@
-```bash
-\$ whoami
-[Fariyuanxa] - Developer & Cybersecurity Enthusiast
+# 💫 About Me:
+```bash<br>\$ whoami<br>[Fariyuanxa] - Developer & Cybersecurity Enthusiast<br><br>\$ cat about.txt<br>Passionate about backend engineering, Linux customization, and defensive cybersecurity (Blue Team). <br>I spend my time building lightweight software, tinkering with local servers, and analyzing security logs.<br><br>\$ ls -la ./skills<br>drwxr-xr-x  backend_dev     # Go (Gin), REST API, SQLite, MySQL<br>drwxr-xr-x  mobile_web      # Flutter, Hugo<br>drwxr-xr-x  blue_team       # SIEM (Wazuh, Splunk), Incident Response, Memory Forensics<br>drwxr-xr-x  sysadmin_net    # Linux, Bash, OpenVPN, Networking
 
-\$ cat about.txt
-Passionate about backend engineering, Linux customization, and defensive cybersecurity (Blue Team). 
-I spend my time building lightweight software, tinkering with local servers, and analyzing security logs.
-
-\$ ls -la ./skills
-drwxr-xr-x  backend_dev     # Go (Gin), REST API, SQLite, MySQL
-drwxr-xr-x  mobile_web      # Flutter, Hugo
-drwxr-xr-x  blue_team       # SIEM (Wazuh, Splunk), Incident Response, Memory Forensics
-drwxr-xr-x  sysadmin_net    # Linux, Bash, OpenVPN, Networking
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/hepiloo) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yuanxa_eflo237) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:farizyuanda36@gmail.com) 
@@ -21,6 +11,9 @@ drwxr-xr-x  sysadmin_net    # Linux, Bash, OpenVPN, Networking
 ![](https://github-readme-stats.shion.dev/api?username=Farizyuanxa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Farizyuanxa&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Farizyuanxa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Farizyuanxa&theme=dark&no-frame=false&no-bg=false&margin-w=4)
 
 ---
 [![](https://komarev.com/ghpvc/?username=Farizyuanxa&icon=0&color=0)](https://visitcount.itsvg.in)
